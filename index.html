@@ -1,0 +1,322 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>百傘觀察誌</title>
+<meta name="claude:search" content="百傘觀察誌是一個雨傘觀察研究成果網站，可瀏覽研究方法、分類圖表、100 張照片與插畫圖鑑，以及成果海報。冰藍玻璃質感的作品集，支援搜尋、篩選與放大檢視。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap">
+<style>
+/* layout: editorial two-column section heads, asymmetric figure mosaic, museum-label captions */
+:root{--white:#fff;--ink:#0e1a33;--navy:#14306b;--navy-d:#0b1f4a;--sky:#e8f0fa;--sky-2:#c9dbf2;--grey:#f4f5f7;--line:#dde1e8;--mute:#5b6579;--male:#14306b;--female:#6c9fd8;
+--serif:"Noto Serif TC","Songti TC",PMingLiU,serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--white);color:var(--ink);font:15px/1.8 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:2px solid var(--female);outline-offset:2px}
+[hidden]{display:none!important}
+.wrap{max-width:1280px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.en{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);line-height:1.5}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.3;margin:0;text-wrap:balance}
+p{margin:0}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:900;font-size:19px;letter-spacing:.06em;white-space:nowrap}
+.brand svg{width:30px;height:30px}
+nav{display:flex;gap:28px;height:100%}
+nav a{display:flex;flex-direction:column;justify-content:center;border-bottom:3px solid transparent;border-top:3px solid transparent;line-height:1.35;white-space:nowrap}
+nav a b{font-weight:500;font-size:14px}
+nav a span{font:9.5px var(--mono);letter-spacing:.08em;color:var(--mute)}
+nav a:hover b{color:var(--navy)}
+nav a[aria-current=page]{border-bottom-color:var(--navy);color:var(--navy)}
+#menu{display:none;border:1px solid var(--line);padding:6px 14px;font-size:13px}
+@media(max-width:1120px){
+ #menu{display:block}
+ nav{display:none;position:absolute;left:0;right:0;top:72px;height:auto;background:var(--white);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:8px 20px 16px;max-height:calc(100vh - 90px);overflow:auto}
+ nav.open{display:flex}
+ nav a{flex-direction:row;align-items:center;justify-content:space-between;padding:10px 0;border:0;border-bottom:1px solid var(--line)}
+}
+
+.btn{display:inline-flex;align-items:center;gap:14px;padding:12px 24px;border:1px solid var(--navy);color:var(--navy);font-weight:500}
+.btn.solid{background:var(--navy);color:var(--white)}
+.btn:hover{background:var(--navy-d);color:var(--white)}
+
+/* home */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;padding-block:52px 40px;align-items:center}
+.hero .who{border-left:2px solid var(--navy);padding-left:14px;font-size:13px;color:var(--mute);line-height:1.7}
+.hero .who b{display:block;color:var(--ink);font-size:15px;font-weight:500}
+.hero h1{font-size:clamp(52px,7.4vw,100px);font-weight:900;letter-spacing:.02em;line-height:1.14;margin:32px 0 16px;color:var(--navy-d)}
+.hero .sub{font-size:12px;margin-bottom:28px;color:var(--navy)}
+.hero .intro{max-width:30em;color:#333e55;margin-bottom:32px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.trio{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;min-width:0}
+.trio div{position:relative;background:var(--grey);isolation:isolate;min-width:0;aspect-ratio:1}
+.trio div:first-child{grid-row:span 2;aspect-ratio:auto}
+.trio img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.spectrum{background:var(--sky);padding-block:32px}
+.spectrum .top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:end;margin-bottom:16px}
+.spectrum h2{font-size:22px}
+.strip{display:flex;height:76px;gap:2px}
+.strip button{flex:1;min-width:0;border:1px solid rgba(14,26,51,.16);border-radius:40px 40px 0 0;transition:transform .15s}
+.strip button:hover,.strip button:focus-visible{transform:translateY(-8px)}
+.strip-lab{display:flex;justify-content:space-between;margin-top:8px;font-size:12px;color:var(--mute);gap:12px}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);padding-block:56px 64px}
+.stats a{border-left:1px solid var(--line);padding:4px 24px;min-width:0}
+.stats b{display:block;font:500 clamp(48px,6vw,76px)/1.1 var(--mono);color:var(--navy);letter-spacing:-.04em}
+.stats strong{display:block;font-family:var(--serif);font-size:17px}
+
+/* inner pages */
+.pagehead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:end;padding-block:64px 36px;border-bottom:1px solid var(--ink)}
+.pagehead h1{font-size:clamp(36px,5vw,60px);font-weight:900;color:var(--navy-d);margin-top:8px}
+.pagehead p{color:var(--mute)}
+.sec{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;padding-block:56px;border-bottom:1px solid var(--line)}
+.sec>.lab h2{font-size:24px;margin-bottom:6px}
+.sec>.lab p{font-size:13px;color:var(--mute);margin-top:12px}
+.sec>div{min-width:0}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--grey);padding:24px;min-width:0}
+.card.sky{background:var(--sky)}
+.card.navy{background:var(--navy-d);color:var(--white)}
+.card.navy .en{color:var(--sky-2)}
+.card h3{font-size:20px;margin:6px 0 4px}
+.question{font-family:var(--serif);font-size:clamp(22px,2.8vw,34px);line-height:1.6;color:var(--navy-d);max-width:22em}
+.timeline{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
+.timeline li{list-style:none;border-top:2px solid var(--navy);padding:18px 12px 0 0;position:relative}
+.timeline li:before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--white);border:2px solid var(--navy)}
+ul.timeline,ol.timeline{padding:0;margin:0}
+.timeline b{display:block;font:500 28px var(--mono);color:var(--navy)}
+.phase{margin:0 0 14px;font-weight:500}
+.phase+.timeline{margin-bottom:40px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;counter-reset:s}
+.flow div{background:var(--sky);padding:20px}
+.flow div:nth-child(even){background:var(--grey)}
+.flow h3{font-size:18px}
+.flow p{font-size:13px;color:var(--mute)}
+
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;padding-block:32px 0}
+.kpis a{background:var(--sky);padding:18px 16px;min-width:0;cursor:pointer}
+.kpis b{display:block;font:500 34px/1.3 var(--mono);color:var(--navy)}
+.kpis small{display:block;color:var(--mute);line-height:1.5}
+.bars{display:flex;flex-direction:column;gap:4px}
+.bar{display:grid;grid-template-columns:64px minmax(0,1fr) 92px;gap:12px;align-items:center;text-align:left;width:100%;padding:3px 0}
+.bar:hover{background:var(--grey)}
+.bar i{display:block;height:20px;border-radius:0 4px 4px 0;box-shadow:inset 0 0 0 1px rgba(14,26,51,.22)}
+.bar span:last-child{font:13px var(--mono);text-align:right}
+.butter{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr);gap:6px 10px;align-items:center}
+.butter .l{display:flex;justify-content:flex-end;align-items:center;gap:8px}
+.butter .r{display:flex;align-items:center;gap:8px}
+.butter i{height:16px;display:block}
+.butter .l i{background:var(--female);border-radius:4px 0 0 4px}
+.butter .r i{background:var(--male);border-radius:0 4px 4px 0}
+.butter em{font:12px var(--mono);font-style:normal;min-width:18px;text-align:center}
+.butter .k{text-align:center;font-size:13px}
+.key{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:2px}
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;width:260px;max-width:100%}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--navy)}
+.dots i.o{background:var(--sky-2)}
+.ratio{display:flex;flex-wrap:wrap;gap:28px;align-items:center}
+.ratio .n b{font:500 44px/1.2 var(--mono);color:var(--navy)}
+.ratio .n div{margin-bottom:12px}
+.insight{display:flex;flex-direction:column;gap:14px;border-top:3px solid var(--navy);background:var(--grey);padding:24px;min-width:0}
+.insight h3{font-size:22px}
+.insight ul{margin:0;padding:12px 0 0 1.1em;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+details{margin-top:24px;font-size:13px}
+summary{cursor:pointer;color:var(--navy)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;margin-top:12px;min-width:360px}
+th,td{border-bottom:1px solid var(--line);padding:5px 20px 5px 0;text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+
+/* grids */
+.tools{padding-block:20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;border-bottom:1px solid var(--line);margin-bottom:28px}
+.tools input,.tools select{border:1px solid var(--line);background:var(--white);padding:8px 12px;border-radius:0;min-width:0}
+.tools input{flex:1 1 220px}
+.count{margin-left:auto;font:12px var(--mono);color:var(--mute)}
+.seg{display:flex;border:1px solid var(--navy)}
+.seg button{padding:7px 16px;font-size:13px;color:var(--navy)}
+.seg button[aria-pressed=true]{background:var(--navy);color:var(--white)}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px 16px;padding-bottom:72px}
+.spec{text-align:left;min-width:0;display:block;width:100%}
+.spec .ph{aspect-ratio:1.397;background:var(--grey);overflow:hidden;border:1px solid var(--line)}
+.spec .ph img{width:100%;height:100%;object-fit:cover}
+.spec .ph img.ill{object-fit:contain;background:var(--white)}
+.spec:hover .ph{border-color:var(--navy)}
+.spec .no{display:flex;justify-content:space-between;align-items:center;font:500 13px var(--mono);margin:8px 0 4px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.spec .no i{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(14,26,51,.25)}
+.spec dl{display:grid;grid-template-columns:auto 1fr;gap:0 10px;margin:0;font-size:12.5px;line-height:1.7}
+.spec dt{color:var(--mute)}.spec dd{margin:0}
+.spec .pair{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.spec .pair .ph{aspect-ratio:1}
+.spec .pair img.ill{object-fit:contain}
+.spec .meta{font-size:12px;color:var(--mute)}
+.grid.both{grid-template-columns:repeat(3,minmax(0,1fr))}
+.empty{padding:40px 0 100px;text-align:center;color:var(--mute)}
+
+.compare{display:grid;grid-template-columns:minmax(0,1fr) 48px minmax(0,1fr);align-items:center;gap:8px;padding-top:36px}
+.compare figure{margin:0}
+.compare button{width:100%;border:1px solid var(--line)}
+.compare img{width:100%;aspect-ratio:1.397;object-fit:contain;background:var(--white)}
+.compare figcaption{font-size:13px;margin-top:6px}
+.compare .arr{text-align:center;font-size:24px;color:var(--navy)}
+.picker{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;justify-content:center}
+.picker button{border:1px solid var(--line);padding:4px 14px;font:12px var(--mono)}
+.picker button[aria-pressed=true]{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.styles figure{margin:0;border:1px solid var(--line);padding:12px}
+.styles img{height:220px;width:100%;object-fit:contain}
+.styles figcaption{font-size:13px;border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+
+.poster-stage{background:var(--sky);padding:clamp(16px,4vw,56px);display:flex;justify-content:center}
+.poster-stage button{cursor:zoom-in;max-width:760px;width:100%}
+.poster-stage img{width:100%;height:auto;box-shadow:0 24px 60px rgba(14,26,51,.22)}
+.poster-only{padding-block:36px 56px}
+.thumbs{display:flex;flex-direction:column;gap:12px}
+.thumbs button{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center;text-align:left;border:1px solid var(--line);padding:8px}
+.thumbs button[aria-pressed=true]{border-color:var(--navy);background:var(--sky)}
+.note{border:1px dashed var(--navy);padding:12px 14px;font-size:13px;color:var(--navy)}
+
+.next{display:flex;justify-content:space-between;gap:16px;align-items:center;padding-block:36px}
+.next a{font-family:var(--serif);font-size:24px;font-weight:700;color:var(--navy)}
+footer{background:var(--navy-d);color:var(--white);padding-block:32px;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+dialog{width:100vw;height:100%;max-width:100vw;max-height:100%;border:0;padding:0;background:var(--white);color:var(--ink)}
+dialog[open]{display:flex;flex-direction:column}
+.dbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:calc(10px + env(safe-area-inset-top,0px)) 20px 10px;border-bottom:1px solid var(--line)}
+.dbar h3{font-size:18px}
+.dbar .r{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dbtn{border:1px solid var(--line);padding:6px 14px;font-size:13px}
+.dbtn:disabled{opacity:.35;cursor:default}
+.stage{flex:1;min-height:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:16px;padding:16px 20px;background:var(--grey)}
+.stage figure{margin:0;display:flex;flex-direction:column;min-height:0;gap:6px}
+.stage img{flex:1;min-height:0;width:100%;object-fit:contain;background:var(--white)}
+.stage figcaption{font-size:12px;color:var(--mute);text-align:center}
+.stage.zoom{display:block;overflow:auto;cursor:zoom-out}
+.stage.zoom img{width:auto;max-width:none;margin:0 auto;height:auto}
+.stage.poster{cursor:zoom-in}.stage.poster.zoom{cursor:zoom-out}
+.dinfo{display:flex;flex-wrap:wrap;gap:4px 28px;padding:10px 20px calc(10px + env(safe-area-inset-bottom,0px));font-size:13px}
+.dinfo span b{color:var(--mute);font-weight:400;margin-right:8px}
+
+@media(max-width:1000px){
+ .hero{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:36px}
+ .sec{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:40px}
+ .pagehead{grid-template-columns:minmax(0,1fr);gap:12px;padding-block:40px 24px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .grid.both{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cards.c3{grid-template-columns:minmax(0,1fr)}
+ .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:640px){
+ .trio{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.trio div:first-child{grid-column:1/3;grid-row:auto;aspect-ratio:1}
+ .stats{grid-template-columns:1fr 1fr;gap:32px 0;padding-block:40px}
+ .stats a{padding:0 14px}
+ .strip{gap:0;height:56px}.strip button{border-width:0;border-radius:0}
+ .cards,.timeline,.flow,.kpis{grid-template-columns:minmax(0,1fr)}
+ .kpis{grid-template-columns:1fr 1fr}
+ .timeline li{border-top:0;border-left:2px solid var(--navy);padding:0 0 18px 20px}
+ .timeline li:before{left:-7px;top:6px}
+ .grid,.grid.both{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 10px}
+ .grid.both{grid-template-columns:minmax(0,1fr)}
+ .compare{grid-template-columns:minmax(0,1fr)}.compare .arr{transform:rotate(90deg)}
+ .stage{grid-auto-flow:row;grid-template-rows:none;grid-auto-rows:minmax(0,1fr);grid-auto-columns:auto;grid-template-columns:minmax(0,1fr)}
+ .styles.cards img{height:180px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ── ice-glass theme ── */
+:root{--white:#fff;--ink:#1b2742;--navy:#3553a8;--navy-d:#22345f;--sky:#e6effc;--sky-2:#cddcf5;--grey:#f0f4fb;--line:#dbe4f4;--mute:#56647f;--male:#3553a8;--female:#62b8e8;
+--serif:var(--sans);--grad:linear-gradient(105deg,#8ea2f5,#72cdf2);
+--glass:linear-gradient(150deg,rgba(255,255,255,.82),rgba(255,255,255,.48));--edge:rgba(255,255,255,.95);
+--shadow:0 14px 40px rgba(84,116,180,.13),inset 0 1px 0 #fff,inset 0 0 24px rgba(255,255,255,.55)}
+body{background:radial-gradient(900px 620px at 88% 4%,rgba(150,184,255,.34),transparent 70%),radial-gradient(760px 560px at 4% 30%,rgba(140,220,246,.30),transparent 70%),radial-gradient(800px 700px at 70% 80%,rgba(190,180,250,.22),transparent 70%),#f3f7fd;background-attachment:fixed;min-height:100vh}
+header{background:rgba(247,250,255,.72);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid var(--edge);box-shadow:0 4px 24px rgba(84,116,180,.09)}
+.brand{font-weight:700}
+nav a[aria-current=page]{border-bottom-color:#8ea2f5}
+h1,h2,h3,h4{font-weight:700}
+.hero h1,.pagehead h1{background:linear-gradient(170deg,#22345f 10%,#5f7fc0 45%,#2b4478 62%,#7e9bd6 95%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 #fff) drop-shadow(0 6px 12px rgba(84,116,180,.2))}
+.hero .who{border-left-color:#8ea2f5}
+
+/* glass buttons */
+.hero .btn{position:relative;overflow:hidden;isolation:isolate;border-radius:14px;padding:15px 30px;border:1px solid var(--edge);color:var(--navy-d);background:linear-gradient(155deg,rgba(255,255,255,.78),rgba(255,255,255,.22) 55%,rgba(196,214,250,.42));backdrop-filter:blur(14px) saturate(1.6);-webkit-backdrop-filter:blur(14px) saturate(1.6);box-shadow:0 10px 28px rgba(84,116,180,.24),inset 0 1.5px 0 #fff,inset 0 -8px 16px rgba(130,160,230,.18),0 0 0 1px rgba(122,148,210,.22);transition:transform .2s,box-shadow .2s}
+.hero .btn.solid{background:linear-gradient(155deg,rgba(152,170,250,.82),rgba(122,190,245,.58) 55%,rgba(112,214,240,.78));color:#14254d}
+.hero .btn::before{content:"";position:absolute;z-index:-1;left:6px;right:6px;top:2px;height:45%;border-radius:11px 11px 50% 50%;background:linear-gradient(rgba(255,255,255,.75),rgba(255,255,255,.06))}
+.hero .btn:hover{color:var(--navy-d);transform:translateY(-2px);box-shadow:0 16px 36px rgba(84,116,180,.32),inset 0 1.5px 0 #fff,inset 0 -8px 16px rgba(130,160,230,.24),0 0 0 1px rgba(122,148,210,.35)}
+
+/* panels */
+.trio div,.card,.insight,.stats,.spectrum .wrap,.kpis a,.flow div,.flow div:nth-child(even),.styles figure,.poster-stage,.thumbs button{background:var(--glass);border:1px solid var(--edge);border-radius:20px;box-shadow:var(--shadow)}
+.card.sky{background:linear-gradient(150deg,rgba(231,238,255,.92),rgba(225,244,253,.7))}
+.trio div{overflow:hidden;background:linear-gradient(150deg,#fff,#e9f0fc)}
+.insight{border-top:3px solid #8ea2f5}
+.spectrum{background:none;padding-block:0}
+.spectrum .wrap{max-width:1240px;margin:0 20px;padding:28px 24px}
+@media(min-width:1281px){.spectrum .wrap{margin:0 auto}}
+.stats{max-width:1240px;margin:28px 20px 48px;padding:28px 0}
+@media(min-width:1281px){.stats{margin-inline:auto}}
+.stats a:first-child{border-left:0}
+.stats b{font-weight:400;color:var(--navy)}
+.pagehead{border-bottom:1px solid var(--line)}
+.sec{border:0;background:var(--glass);border:1px solid var(--edge);border-radius:24px;box-shadow:var(--shadow);padding:36px 32px;margin-top:24px}
+.flow{gap:12px}
+.kpis a{border-radius:16px}
+.tools input,.tools select,.dbtn,#menu,.picker button{border-radius:12px;background:rgba(255,255,255,.75);border-color:var(--line)}
+.tools{border-bottom:0}
+.seg{border-radius:12px;overflow:hidden;background:rgba(255,255,255,.7);border-color:#b9c9ee}
+.seg button[aria-pressed=true],.picker button[aria-pressed=true]{background:var(--grad);color:#14254d;border-color:transparent}
+.spec{background:var(--glass);border:1px solid var(--edge);border-radius:18px;box-shadow:var(--shadow);padding:8px 8px 12px}
+.spec .ph,.compare button{border-radius:12px;overflow:hidden;border-color:var(--line);background:#fff}
+.spec .no,.spec dl,.spec .meta{padding-inline:4px}
+.poster-stage{background:linear-gradient(150deg,rgba(231,238,255,.9),rgba(225,244,253,.65))}
+.next a{font-weight:700}
+footer{background:linear-gradient(105deg,#dfe6fd,#dcf1fc);color:var(--navy-d);border-top:1px solid var(--edge)}
+dialog{background:#f5f8fe}
+.dots i{background:linear-gradient(140deg,#6f86d8,#3553a8)}.dots i.o{background:var(--sky-2)}
+.bar{border-radius:8px}
+@media(max-width:640px){.sec{padding:24px 16px}.stats{margin-inline:16px}.spectrum .wrap{margin:0 12px;padding:20px 12px}.grid .spec{padding:6px 6px 10px}}
+@supports not (backdrop-filter:blur(1px)){header{background:#f7faff}}
+
+/* numbers: Outfit has an open zero (no dot) */
+:root{--mono:"Outfit","Century Gothic","Noto Sans TC",system-ui,sans-serif}
+.stats{gap:16px;background:none;border:0;box-shadow:none;padding:0;margin-block:28px 56px}
+.stats a,.stats a:first-child{display:flex;flex-direction:column;align-items:center;text-align:center;padding:30px 12px 24px;background:var(--glass);border:1px solid var(--edge);border-radius:24px;box-shadow:var(--shadow)}
+.stats b{font:300 clamp(60px,7vw,96px)/1 var(--mono);letter-spacing:.01em;background:linear-gradient(160deg,#3553a8 20%,#6f8fe6 60%,#55b9e6);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:6px}
+.stats strong{font:500 17px/1.6 var(--sans);letter-spacing:.14em;color:var(--navy-d);margin-top:6px}
+.stats .en{font-size:11px;letter-spacing:.22em;margin-top:8px;padding-top:8px;border-top:1px solid var(--line);min-width:96px}
+@media(max-width:640px){.stats{gap:12px;padding-block:0}.stats a,.stats a:first-child{padding:22px 6px 18px}}
+</style>
+<header><div class="wrap"><a class="brand" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16C3 8 9 3 16 3s13 5 14 13c-3-2-6-2-7 0-2-2-5-2-7 0-2-2-5-2-7 0-1-2-4-2-7 0z" fill="#3553a8"/><path d="M16 15v10a3 3 0 0 1-6 0" fill="none" stroke="#3553a8" stroke-width="2"/></svg>百傘觀察誌</a><button id="menu" aria-expanded="false" aria-controls="nav">選單 MENU</button><nav id="nav" aria-label="主選單"><a href="#home"><b>首頁</b><span>HOME</span></a><a href="#method"><b>研究方法</b><span>RESEARCH METHOD</span></a><a href="#data"><b>分類數據</b><span>DATA CLASSIFICATION</span></a><a href="#atlas"><b>觀察圖鑑</b><span>OBSERVATION ATLAS</span></a><a href="#transform"><b>圖像轉換</b><span>IMAGE TRANSFORMATION</span></a><a href="#poster"><b>成果海報</b><span>FINAL POSTER</span></a></nav></div></header>
+<main><div id="page-home"><div class="wrap"><div class="hero"><div style="min-width:0">
+<div class="who">國立臺中科技大學｜商業設計系<b>林彧亘｜商設二1</b></div>
+<h1>百傘<br>觀察誌</h1><div class="en sub">100 Umbrellas Observation Atlas</div>
+<p class="intro">雨天與烈日的中午，校園周邊撐起各式各樣的傘。本研究記錄中科大附近 100 把雨傘，從顏色、圖案與傘型比較使用特徵，並將每一把傘重新繪製成插畫。</p>
+<div class="actions"><a class="btn solid" href="#atlas">探索圖鑑 <span>→</span></a><a class="btn" href="#data">查看研究數據</a></div></div>
+<div class="trio">
+<div><img src="img/s/h095.jpg" alt="095 號花紋雨傘插畫" class=""></div><div><img src="img/s/h037.jpg" alt="037 號迷彩雨傘插畫" class=""></div><div><img src="img/s/h065.jpg" alt="065 號藍色雨傘插畫" class=""></div>
+</div></div></div>
+<div class="spectrum"><div class="wrap"><div class="top"><div><div class="en">Color index of 100 umbrellas</div><h2>百傘色譜</h2></div><p style="font-size:13px">每一格是一把傘，依色系排列。點選可看照片與插畫。</p></div>
+<div class="strip" id="strip"></div><div class="strip-lab"><span>藍色系 33 把</span><span>灰・白・粉・黑・紫・透明・黃・紅・橘</span><span>綠色系 2 把</span></div></div></div>
+<div class="wrap stats">
+<a href="#atlas"><b>100</b><strong>張觀察樣本</strong><span class="en">Samples</span></a>
+<a href="#transform"><b>100</b><strong>張圖像轉化</strong><span class="en">Illustrations</span></a>
+<a href="#data"><b>5</b><strong>種分類項目</strong><span class="en">Categories</span></a>
+<a href="#poster"><b>1</b><strong>張成果海報</strong><span class="en">Final Poster</span></a></div></div><div id="page-method" hidden><div class="wrap"><div class="pagehead"><div><div class="en">Research method</div><h1>研究方法</h1></div><p>以攝影紀錄與移動觀察蒐集樣本，建立分類標準後進行數量統計與比較。</p></div><section class="sec"><div class="lab"><div class="en">Overview</div><h2>研究概要</h2></div><div><div class="cards">
+<div class="card sky"><span class="en">Subject</span><h3>研究對象</h3><p>中科大附近學生使用的雨傘，共 100 把（女性 50、男性 50）</p></div>
+<div class="card"><span class="en">Time</span><h3>觀察時間</h3><p><span class="mono">9/29 – 12/19</span>，中午時段</p></div>
+<div class="card"><span class="en">Place</span><h3>觀察地點</h3><p>台中科技大學附近</p></div>
+<div class="card sky"><span class="en">Method</span><h3>觀察方式</h3><p>攝影紀錄、移動觀察、分類統計</p></div></div></div></section><section class="sec"><div class="lab"><div class="en">Purpose</div><h2>研究目的</h2></div><div><p class="question">不同性別使用者在雨傘的顏色、圖案及傘型上，是否呈現不同的外觀特徵？</p>
+<div class="cards c3" style="margin-top:28px"><div class="card"><h3>看見偏好</h3><p>找出最多人使用的雨傘顏色與款式。</p></div><div class="card"><h3>比較差異</h3><p>比較男女樣本在顏色、圖案與傘型上的分布。</p></div><div class="card"><h3>轉為設計</h3><p>把觀察結果整理成圖鑑、圖表與設計方向。</p></div></div></div></section><section class="sec"><div class="lab"><div class="en">Timeline</div><h2>研究時程</h2></div><div><p class="phase">第 1–5 週｜實地觀察（累積照片張數）</p><ol class="timeline"><li><span class="en">Week 1</span><b>20</b>張觀察照片</li><li><span class="en">Week 2</span><b>40</b>張觀察照片</li><li><span class="en">Week 3</span><b>60</b>張觀察照片</li><li><span class="en">Week 4</span><b>80</b>張觀察照片</li><li><span class="en">Week 5</span><b>100</b>張觀察照片</li></ol><p class="phase">第 6–10 週｜圖像轉化（累積插畫張數）</p><ol class="timeline"><li><span class="en">Week 6</span><b>20</b>張轉化插畫</li><li><span class="en">Week 7</span><b>40</b>張轉化插畫</li><li><span class="en">Week 8</span><b>60</b>張轉化插畫</li><li><span class="en">Week 9</span><b>80</b>張轉化插畫</li><li><span class="en">Week 10</span><b>100</b>張轉化插畫</li></ol></div></section><section class="sec"><div class="lab"><div class="en">Process</div><h2>研究流程</h2></div><div><div class="flow"><div><span class="en">Step 1</span><h3>實地拍攝</h3><p>記錄校園周邊的撐傘情境</p></div><div><span class="en">Step 2</span><h3>分類建檔</h3><p>顏色、性別、傘型、圖案、透明度</p></div><div><span class="en">Step 3</span><h3>圖像轉化</h3><p>依相同編號繪製 100 張插畫</p></div><div><span class="en">Step 4</span><h3>分析呈現</h3><p>統計圖表、三項洞察與成果海報</p></div></div></div></section><section class="sec"><div class="lab"><div class="en">Limitations</div><h2>研究限制</h2></div><div><div class="cards"><div class="card"><h3>限制</h3><p>僅蒐集 100 把，拍攝範圍與時間有限；顏色依主要傘面判定，性別依照片判斷，可能有主觀差異，結果不代表整體學生。</p></div><div class="card sky"><h3>未來改善</h3><p>增加拍攝數量與觀察地點、延長蒐集時間，並記錄不同使用情境。</p></div></div></div></section><div class="next"><span class="en">Next page</span><a href="#data">分類數據 →</a></div></div></div><div id="page-data" hidden><div class="wrap"><div class="pagehead"><div><div class="en">Data classification</div><h1>分類數據</h1></div><p>樣本共 100 把雨傘，依五個項目分類。點選顏色長條或上方數字卡，可跳到圖鑑查看對應樣本。</p></div><div class="kpis">
+<a data-go='{"f":"藍"}' href="#atlas"><small>顏色分類</small><b>33%</b><small>藍色系最多</small></a>
+<a data-go='{"g":"女"}' href="#atlas"><small>使用者性別</small><b>50:50</b><small>女性：男性</small></a>
+<a data-go='{"s":"摺疊傘"}' href="#atlas"><small>傘型結構</small><b>91%</b><small>折疊傘</small></a>
+<a data-go='{"p":"0"}' href="#atlas"><small>表面圖案</small><b>77%</b><small>無圖案</small></a>
+<a data-go='{"t":"0"}' href="#atlas"><small>透明程度</small><b>95%</b><small>不透明</small></a></div><section class="sec"><div class="lab"><div class="en">01 Color</div><h2>顏色分類</h2><p>依傘面主要顏色判定，深淺色合併計算。單位：把（N＝100）。</p></div><div><div class="bars" id="colorbars"></div></div></section><section class="sec"><div class="lab"><div class="en">02 Gender</div><h2>使用者性別</h2><p>依照片中使用者判斷。單位：把。</p></div><div><p style="margin-bottom:16px">女性 <b class="mono">50</b> 把、男性 <b class="mono">50</b> 把。下圖為各色系的男女使用數量。</p>
+<div class="butter" style="margin-bottom:10px;font-size:13px"><div class="l"><span><span class="key" style="background:var(--female)"></span>女性（50）</span></div><div></div><div class="r"><span><span class="key" style="background:var(--male)"></span>男性（50）</span></div></div><div class="butter" id="butter"></div>
+<details><summary>查看數據表</summary><div class="scroll"><table id="ctable"></table></div></details></div></section><section class="sec"><div class="lab"><div class="en">03 Structure</div><h2>傘型結構</h2><p>依結構及收納方式區分。一點代表一把傘。</p></div><div><div class="ratio"><div class="dots" data-v="91" role="img" aria-label="折疊傘 91 把，直傘 9 把"></div><div class="n"><div><span class="key" style="background:var(--navy)"></span>折疊傘<br><b>91%</b> 91 把</div><div><span class="key" style="background:var(--sky-2)"></span>直傘<br><b>9%</b> 9 把</div></div></div></div></section><section class="sec"><div class="lab"><div class="en">04 Pattern</div><h2>表面圖案</h2><p>傘面是否具有圖案、文字、插畫或裝飾紋樣。</p></div><div><div class="ratio"><div class="dots" data-v="23" role="img" aria-label="有圖案 23 把，無圖案 77 把"></div><div class="n"><div><span class="key" style="background:var(--navy)"></span>有圖案<br><b>23%</b> 23 把</div><div><span class="key" style="background:var(--sky-2)"></span>無圖案<br><b>77%</b> 77 把</div></div></div><h3 style="margin:36px 0 12px;font-size:18px">圖案類型（23 把）</h3><div class="bars" id="patbars"></div><p style="margin-top:14px;font-size:13px;color:var(--mute)">有圖案的傘：女性 13 把、男性 10 把。</p></div></section><section class="sec"><div class="lab"><div class="en">05 Transparency</div><h2>透明程度</h2><p>輔助分類，依傘面材質的視覺透明程度區分。</p></div><div><div class="ratio"><div class="dots" data-v="5" role="img" aria-label="透明 5 把，不透明 95 把"></div><div class="n"><div><span class="key" style="background:var(--navy)"></span>透明<br><b>5%</b> 5 把</div><div><span class="key" style="background:var(--sky-2)"></span>不透明<br><b>95%</b> 95 把</div></div></div></div></section><section class="sec"><div class="lab"><div class="en">Insights</div><h2>三項研究洞察</h2></div><div><div class="cards c3"><article class="insight"><span class="en">Insight 01 · Common</span><h3>共同特徵</h3><p>藍色系與折疊結構是本次觀察中最普遍的特徵，外觀之外也呈現明顯的結構使用傾向。</p><ul><li>藍色系 33 把（33%）</li><li>折疊傘 91 把（91%）</li><li>男女皆以折疊傘為主</li></ul></article><article class="insight"><span class="en">Insight 02 · Difference</span><h3>男女差異</h3><p>女性樣本的藍色系與圖案傘較多，男性樣本則有較多灰色及黑色雨傘。</p><ul><li>藍色系：女 20、男 13</li><li>灰色系：女 5、男 11</li><li>黑色系：女 1、男 6</li><li>圖案傘：女 13、男 10</li></ul></article><article class="insight"><span class="en">Insight 03 · Design value</span><h3>設計價值</h3><p>純色簡潔仍是主流，圖案提供個性表現。可在便利的折疊結構上發展多元色彩、個性化圖案與品牌視覺。</p><ul><li>無圖案 77 把（77%）</li><li>有圖案 23 把（23%）</li><li>圖案傘以折疊傘為主</li></ul></article></div></div></section><div class="next"><span class="en">Next page</span><a href="#atlas">觀察圖鑑 →</a></div></div></div><div id="page-atlas" hidden><div class="wrap"><div class="pagehead"><div><div class="en">Observation atlas</div><h1>觀察圖鑑</h1></div><p>001 至 100 號原始雨傘照片。可搜尋、篩選，點選任一張即可放大。</p></div><div class="tools" id="tools-atlas"></div><div class="grid" id="grid-atlas"></div><p class="empty" id="empty-atlas" hidden>沒有符合條件的樣本。請改用其他關鍵字，或按「重設」。</p><div class="next"><span class="en">Next page</span><a href="#transform">圖像轉換 →</a></div></div></div><div id="page-transform" hidden><div class="wrap"><div class="pagehead"><div><div class="en">Image transformation</div><h1>圖像轉換</h1></div><p>100 張插畫與原始照片使用相同編號。切換「插畫、照片、對照」，點選可並排放大。</p></div><section class="sec"><div class="lab"><div class="en">Visual system</div><h2>轉化風格試作</h2><p>轉化前以同一把傘測試三種風格。最終圖鑑以細輪廓線與簡潔色塊呈現。</p></div><div><div class="cards c3 styles"><figure><img src="img/s/styleA.jpg" alt="風格試作 A" class=""><figcaption><b>提案 A｜簡筆畫</b><br>有顏色的邊框線條＋簡單色塊，清透淺色</figcaption></figure><figure><img src="img/s/styleB.jpg" alt="風格試作 B" class=""><figcaption><b>提案 B｜平塗色塊</b><br>簡單概括造型、扁平色塊，原色</figcaption></figure><figure><img src="img/s/styleC.jpg" alt="風格試作 C" class=""><figcaption><b>提案 C｜水彩風格</b><br>簡單色塊表現、省略細節，原色</figcaption></figure></div></div></section><section class="sec"><div class="lab"><div class="en">Before / After</div><h2>原照與插畫對照</h2><p>選擇編號，或點圖放大。</p></div><div><div class="compare" style="padding-top:0" id="cmp"></div><div class="picker" id="picker" aria-label="選擇對照樣本"></div></div></section><div class="tools" id="tools-transform"></div><div class="grid" id="grid-transform"></div><p class="empty" id="empty-transform" hidden>沒有符合條件的樣本。請改用其他關鍵字，或按「重設」。</p><div class="next"><span class="en">Next page</span><a href="#poster">成果海報 →</a></div></div></div><div id="page-poster" hidden><div class="wrap"><div class="pagehead"><div><div class="en">Final poster</div><h1>成果海報</h1></div><p>「百傘觀察誌」成果海報，整合 100 把雨傘的圖像紀錄與顏色、圖案、傘型分析。直式完整比例呈現，點圖可放大。</p></div><div class="poster-only"><div class="poster-stage"><button id="poster-open" aria-label="放大檢視海報"><img src="img/s/poster.jpg" alt="百傘觀察誌成果海報"></button></div></div><section class="sec"><div class="lab"><div class="en">Design concept</div><h2>設計理念</h2></div><div><div class="cards"><div class="card"><h3>版面構成</h3><p>上方為主標題與樣本數，中段收錄百傘圖像紀錄，下方分區呈現研究方法、統計圖表與研究小結。</p></div><div class="card"><h3>色彩</h3><p>白底搭配深藍色系，讓雨傘本身的顏色成為畫面焦點。</p></div><div class="card"><h3>字體</h3><p>粗黑斜體呈現主標題與重要數據，內文使用簡潔黑體。</p></div><div class="card"><h3>資訊層級</h3><p>先看標題與 100 把樣本，再依編號閱讀五個分析區塊與結論。</p></div></div></div></section><div class="next"><span class="en">Next page</span><a href="#home">首頁 →</a></div></div></div></main>
+<footer><div class="wrap"><span>百傘觀察誌　100 UMBRELLAS OBSERVATION ATLAS</span><span>國立臺中科技大學 商業設計系｜商設二1 林彧亘</span></div></footer>
+<dialog id="box" aria-labelledby="dtitle"><div class="dbar"><h3 id="dtitle"></h3><div class="r"><span class="seg" id="modes"><button data-m="both">對照</button><button data-m="photo">照片</button><button data-m="ill">插畫</button></span><span id="nav2"><button class="dbtn" id="prev">← 上一張</button> <button class="dbtn" id="next">下一張 →</button></span><button class="dbtn" id="zoom">原始尺寸</button><button class="dbtn" id="close">關閉 ✕</button></div></div><div class="stage" id="stage"></div><div class="dinfo" id="dinfo"></div></dialog>
+<script>const DATA=[[1,"白","白","折疊傘",0,"女"],[2,"白","白","折疊傘",0,"男"],[3,"白","白","折疊傘",0,"男"],[4,"黃","黃","折疊傘",1,"女"],[5,"黃","黃","折疊傘",0,"男"],[6,"白","白","折疊傘",0,"女"],[7,"黃","黃","折疊傘",0,"男"],[8,"白","白","折疊傘",0,"女"],[9,"白","白","折疊傘",0,"女"],[10,"白","白","折疊傘",0,"男"],[11,"紅","紅","折疊傘",1,"男"],[12,"橘","橘","折疊傘",1,"女"],[13,"紅","紅","折疊傘",0,"女"],[14,"銀灰","灰","折疊傘",0,"女"],[15,"粉","粉","折疊傘",0,"女"],[16,"紅","紅","折疊傘",0,"女"],[17,"粉","粉","折疊傘",0,"女"],[18,"粉","粉","折疊傘",0,"女"],[19,"粉","粉","折疊傘",1,"女"],[20,"粉","粉","折疊傘",0,"女"],[21,"粉","粉","折疊傘",1,"女"],[22,"橘","橘","折疊傘",1,"女"],[23,"黃","黃","折疊傘",0,"男"],[24,"粉","粉","折疊傘",0,"女"],[25,"白","白","折疊傘",0,"男"],[26,"白","白","折疊傘",1,"女"],[27,"橘","橘","折疊傘",0,"女"],[28,"白","白","折疊傘",1,"男"],[29,"白","白","折疊傘",0,"女"],[30,"粉","粉","折疊傘",0,"男"],[31,"藍","藍","折疊傘",0,"女"],[32,"藍","藍","折疊傘",0,"男"],[33,"黑","黑","折疊傘",0,"男"],[34,"淺灰","灰","折疊傘",0,"男"],[35,"藍","藍","折疊傘",0,"女"],[36,"藍","藍","折疊傘",0,"男"],[37,"綠","綠","折疊傘",1,"男"],[38,"黑","黑","折疊傘",0,"男"],[39,"藍","藍","折疊傘",0,"男"],[40,"黑","黑","直傘",0,"男"],[41,"黑","黑","折疊傘",0,"男"],[42,"藍","藍","折疊傘",0,"女"],[43,"深灰","灰","折疊傘",0,"男"],[44,"深灰","灰","折疊傘",0,"男"],[45,"藍","藍","折疊傘",0,"女"],[46,"深灰","灰","折疊傘",0,"男"],[47,"藍","藍","折疊傘",0,"女"],[48,"淺藍","藍","折疊傘",0,"女"],[49,"淺藍","藍","折疊傘",0,"女"],[50,"淺藍","藍","折疊傘",0,"女"],[51,"紫","紫","折疊傘",0,"女"],[52,"淺藍","藍","折疊傘",0,"女"],[53,"深灰","灰","折疊傘",0,"男"],[54,"淺藍","藍","折疊傘",0,"男"],[55,"淺藍","藍","折疊傘",0,"男"],[56,"紫","紫","折疊傘",0,"女"],[57,"深灰","灰","折疊傘",0,"男"],[58,"藍","藍","折疊傘",0,"女"],[59,"藍","藍","折疊傘",0,"男"],[60,"藍","藍","直傘",0,"女"],[61,"淺藍","藍","折疊傘",0,"女"],[62,"紫","紫","折疊傘",0,"男"],[63,"淺藍","藍","折疊傘",0,"男"],[64,"藍","藍","折疊傘",1,"女"],[65,"藍","藍","折疊傘",1,"男"],[66,"淺藍","藍","折疊傘",1,"男"],[67,"黑","黑","折疊傘",0,"男"],[68,"黑","黑","折疊傘",1,"女"],[69,"藍","藍","折疊傘",0,"男"],[70,"紫","紫","折疊傘",1,"女"],[71,"藍","藍","折疊傘",0,"女"],[72,"藍","藍","折疊傘",1,"女"],[73,"深灰","灰","折疊傘",0,"女"],[74,"深灰","灰","折疊傘",0,"女"],[75,"綠","綠","折疊傘",0,"男"],[76,"藍","藍","直傘",1,"男"],[77,"白","白","折疊傘",0,"男"],[78,"深灰","灰","折疊傘",0,"男"],[79,"黑","黑","折疊傘",1,"男"],[80,"藍","藍","折疊傘",0,"女"],[81,"灰","灰","折疊傘",0,"男"],[82,"灰","灰","直傘",0,"男"],[83,"藍","藍","折疊傘",1,"女"],[84,"藍","藍","折疊傘",1,"男"],[85,"紫","紫","折疊傘",0,"男"],[86,"白","白","折疊傘",0,"男"],[87,"深灰","灰","折疊傘",0,"男"],[88,"淺藍","藍","折疊傘",0,"女"],[89,"藍","藍","折疊傘",1,"男"],[90,"藍","藍","折疊傘",1,"女"],[91,"灰","灰","折疊傘",0,"女"],[92,"深灰","灰","折疊傘",0,"男"],[93,"白","白","折疊傘",1,"男"],[94,"深灰","灰","折疊傘",0,"女"],[95,"藍","藍","折疊傘",1,"女"],[96,"透明","透明","直傘",0,"女"],[97,"透明","透明","直傘",0,"男"],[98,"透明","透明","直傘",0,"女"],[99,"透明","透明","直傘",0,"男"],[100,"透明","透明","直傘",0,"男"]];</script>
+<script src="app.js"></script>
+</body></html>
